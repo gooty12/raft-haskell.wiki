@@ -1,4 +1,6 @@
-List of things to be done to turn this code to production grade software:
+List of things to be done:
+
+* Fix the existing deadlocks.
 
 * Instead of hard-coding cluster configuration read it from a configuration file. Also, use scripts to set up the infrastructure.
 
